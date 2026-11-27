@@ -1,0 +1,27 @@
+bin/
+obj/
+.vs/
+*.user
+TestResults/
+.dotnet/
+
+# Personal documents and generated exports
+*.pdf
+*.docx
+*.cv.json
+/private/
+/output/
+/tmp/
+
+# Local credentials and environment settings
+.env
+.env.*
+accounts.dat
+accounts.dat.*
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Prepared local upload packages
+*.zip
